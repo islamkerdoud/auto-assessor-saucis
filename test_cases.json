@@ -1,0 +1,160 @@
+[
+  {
+    "case_id": "peugeot_307",
+    "car": "Peugeot 307",
+    "year": "2006",
+    "scenario": "Front collision (Table 7 benchmark)",
+    "expert_total_dzd": 98500,
+    "expert_parts": {},
+    "angles": {
+      "front": {
+        "damages": [
+          {
+            "part": "hood",
+            "type": "dent",
+            "damage_coverage_percent": 55.0
+          },
+          {
+            "part": "headlight",
+            "type": "broken_lamp",
+            "damage_coverage_percent": 100.0
+          },
+          {
+            "part": "front-bumper",
+            "type": "dent",
+            "damage_coverage_percent": 22.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "peugeot_208",
+    "car": "Peugeot 208",
+    "year": "2018",
+    "scenario": "Side impact (Table 7 benchmark)",
+    "expert_total_dzd": 35000,
+    "expert_parts": {},
+    "angles": {
+      "left": {
+        "damages": [
+          {
+            "part": "front-door",
+            "type": "dent",
+            "damage_coverage_percent": 18.0
+          },
+          {
+            "part": "back-door",
+            "type": "scratch",
+            "damage_coverage_percent": 12.0
+          },
+          {
+            "part": "fender",
+            "type": "scratch",
+            "damage_coverage_percent": 10.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "renault_symbol",
+    "car": "Renault Symbol",
+    "year": "2015",
+    "scenario": "Rear-end collision (Table 7 benchmark)",
+    "expert_total_dzd": 75000,
+    "expert_parts": {},
+    "angles": {
+      "back": {
+        "damages": [
+          {
+            "part": "trunk",
+            "type": "dent",
+            "damage_coverage_percent": 52.0
+          },
+          {
+            "part": "tail-light",
+            "type": "broken_lamp",
+            "damage_coverage_percent": 100.0
+          },
+          {
+            "part": "back-bumper",
+            "type": "dent",
+            "damage_coverage_percent": 25.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "vw_golf_7",
+    "car": "Volkswagen Golf 7",
+    "year": "2019",
+    "scenario": "Multi-angle damage (Table 7 benchmark)",
+    "expert_total_dzd": 68000,
+    "expert_parts": {},
+    "angles": {
+      "front": {
+        "damages": [
+          {
+            "part": "front-bumper",
+            "type": "scratch",
+            "damage_coverage_percent": 15.0
+          }
+        ]
+      },
+      "left": {
+        "damages": [
+          {
+            "part": "fender",
+            "type": "dent",
+            "damage_coverage_percent": 45.0
+          }
+        ]
+      },
+      "right": {
+        "damages": [
+          {
+            "part": "back-door",
+            "type": "scratch",
+            "damage_coverage_percent": 10.0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "renault_logan_repro",
+    "car": "Renault Logan",
+    "year": "2015",
+    "scenario": "Fixed reproducibility payload (run_reproducibility.py)",
+    "expert_total_dzd": null,
+    "expert_parts": {},
+    "angles": {
+      "front": {
+        "damages": [
+          {
+            "part": "front-door",
+            "type": "shatter",
+            "damage_coverage_percent": 50
+          },
+          {
+            "part": "hood",
+            "type": "shatter",
+            "damage_coverage_percent": 50
+          },
+          {
+            "part": "front-bumper",
+            "type": "dent",
+            "damage_coverage_percent": 20
+          },
+          {
+            "part": "hood",
+            "type": "scratch",
+            "damage_coverage_percent": 15
+          }
+        ]
+      }
+    }
+  }
+]

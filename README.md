@@ -1,0 +1,60 @@
+# Automotive Insurance Damage Assessment: Reproducibility Package
+
+This supplementary release contains the exact agent prompts, structured output schemas, deterministic classification rules, configuration tables, evaluation scripts, and archived experimental results supporting the paper.
+
+> **Blinding & Security Notice**: All local machine paths, credentials, environment files (`.env`), and identifying metadata have been excluded or sanitized for double-blind peer review.
+
+---
+
+## Contents
+
+| File | Description |
+|---|---|
+| `prompts_and_schemas.py` | System prompts and `TypedDict` structured output schemas for Agents B, B2, C, D, and Final QA (`gemini-3.1-pro-preview`, `temperature=0.2`). |
+| `classifier.py` | Agent A deterministic rule tree (`REPLACE` / `REPAIR` / `MANUAL_REVIEW`, `REPLACE_COVERAGE_THRESHOLD = 40.0%`). |
+| `customs.json` | Algerian customs import duty (`tax_customs_rate = 0.38`) and flat CIF freight/insurance fee (`cif_flat_fee_dzd = 3500`). |
+| `parts_registry.json` | 21-component registry with trilingual (`en`/`fr`/`ar`) search names, size categories, structural flags, and local installation costs (DZD). |
+| `test_cases.json` | 5 benchmark damage payloads (4 end-to-end vehicle scenarios + 1 fixed reproducibility case). |
+| `run_repeated_financial_eval.py` | Runner executing `n=10` consecutive pipeline passes per case with full token, grounding URL, exchange-rate, and latency telemetry. |
+| `financial_runs_archive.json` | Complete archive of all `50` consecutive live runs (`n=10 × 5` cases, executed `2026-12-08` to `2026-12-09`) including `265` grounding URL records and refreshed parallel exchange rates (`EUR_DZD=278.0`, `USD_DZD=252.0`, `GBP_DZD=314.0`, `CNY_DZD=36.0`, `CAD_DZD=177.5`, `AED_DZD=69.0`). |
+| `analyze_30_cases_full.py` | 30-part expert benchmark audit, Pre-B2 vs. Full-Pipeline ablation, and Bland–Altman analysis. |
+| `analyze_30_cases_full_summary.json` | Machine-readable 30-part benchmark statistics (`12/30` strict in-range, `15/30` within ±1%, `11.84%` mean bound APD, Bland–Altman bias & 95% LoA). |
+| `bland_altman_30parts_full.png` | 300-DPI Bland–Altman plot (absolute DZD and relative % panels). |
+| `eval_chain_and_delta.py` | Standalone dual-stage perception chain (`full` vs. `cropped`), coverage ratio $\delta$ accuracy, and Agent A threshold sensitivity (`30%` / `40%` / `50%`) evaluator. |
+| `weights/parts_model.pt` | Phase 1 trained `YOLO26-seg` part segmentation weights (`52.02 MB`, 21 vehicle body components). |
+| `weights/best.pt` | Phase 2 trained `YOLO26-seg` damage segmentation weights (`51.97 MB`, 6 damage classes). |
+
+---
+
+## Model & System Hyperparameters
+
+- **Vision Phase 1 (Part Segmentation)**: `YOLO26-seg` (`21` vehicle body components, `conf=0.25`).
+- **Vision Phase 2 (Damage Segmentation)**: `YOLO26-seg` (`6` classes: `dent`, `scratch`, `crack`, `shatter`, `broken_lamp`, `flat_tire`; `conf=0.25`, `10 px` masked crop padding).
+- **LLM Reasoning Backbone**: `gemini-3.1-pro-preview` via Vertex AI (`google-genai` SDK), `temperature=0.2`, 2-pass search-then-format pattern (`google_search` tool in Pass 1; JSON schema enforcement in Pass 2).
+- **Price Verification**: Agent B2 range estimation with `±25%` (`PRICE_TOLERANCE=0.25`) acceptance tolerance and up to `MAX_PRICE_RETRIES=3` re-search rounds.
+- **Currency & Customs Formula**: `P_DZD = round(P_foreign * R_parallel * (1 + 0.38) + 3500)`.
+
+---
+
+## Exact Reproduction Steps
+
+### 1. Re-analyze Archived 30-Part Benchmark & Bland–Altman Plot
+```bash
+python analyze_30_cases_full.py
+```
+
+### 2. Run Repeated Financial Evaluation (`n=10` per case)
+Set your Vertex AI credentials in `.env` (`VITE_GCP_PROJECT_ID`, `VITE_GCP_LOCATION`, `GOOGLE_APPLICATION_CREDENTIALS`) from the repository root, then run:
+```bash
+python revision_eval/run_repeated_financial_eval.py --cases revision_eval/test_cases.json --runs 10 --sleep 5 --resume
+```
+
+### 3. Run Dual-Stage Perception & Coverage $\delta$ Evaluation (Local or Colab)
+Download the Humans in the Loop Car Parts & Damages dataset (COCO or YOLO-seg format), then run:
+```bash
+python eval_chain_and_delta.py \
+  --dataset-dir /path/to/car-parts-and-car-damages \
+  --parts-model weights/parts_model.pt \
+  --damage-model weights/best.pt \
+  --output chain_delta_results.json
+```

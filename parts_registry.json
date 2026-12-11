@@ -1,0 +1,170 @@
+{
+  "front-bumper": {
+    "en": "front bumper",
+    "fr": "pare-chocs avant",
+    "ar": "المصد الأمامي",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 5000
+  },
+  "back-bumper": {
+    "en": "rear bumper",
+    "fr": "pare-chocs arrière",
+    "ar": "المصد الخلفي",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 5000
+  },
+  "front-door": {
+    "en": "front door",
+    "fr": "porte avant",
+    "ar": "باب أمامي",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 5000
+  },
+  "back-door": {
+    "en": "rear door",
+    "fr": "porte arrière",
+    "ar": "باب خلفي",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 5000
+  },
+  "hood": {
+    "en": "hood",
+    "fr": "capot",
+    "ar": "غطاء المحرك",
+    "size": "large",
+    "structural": false,
+    "install_cost_dzd": 6000
+  },
+  "trunk": {
+    "en": "trunk lid",
+    "fr": "malle arrière coffre",
+    "ar": "غطاء الصندوق",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 5000
+  },
+  "fender": {
+    "en": "front fender",
+    "fr": "aile avant",
+    "ar": "الجناح الأمامي",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 4000
+  },
+  "quarter-panel": {
+    "en": "quarter panel",
+    "fr": "aile arrière",
+    "ar": "الجناح الخلفي",
+    "size": "large",
+    "structural": true,
+    "install_cost_dzd": 8000
+  },
+  "roof": {
+    "en": "roof panel",
+    "fr": "toit",
+    "ar": "سقف السيارة",
+    "size": "large",
+    "structural": true,
+    "install_cost_dzd": 8000
+  },
+  "rocker-panel": {
+    "en": "rocker panel",
+    "fr": "bas de caisse",
+    "ar": "العتبة السفلية",
+    "size": "large",
+    "structural": true,
+    "install_cost_dzd": 7000
+  },
+  "windshield": {
+    "en": "windshield",
+    "fr": "pare-brise",
+    "ar": "الزجاج الأمامي",
+    "size": "glass",
+    "structural": true,
+    "install_cost_dzd": 4000
+  },
+  "back-windshield": {
+    "en": "rear windshield",
+    "fr": "lunette arrière",
+    "ar": "الزجاج الخلفي",
+    "size": "glass",
+    "structural": true,
+    "install_cost_dzd": 4000
+  },
+  "front-window": {
+    "en": "front side window",
+    "fr": "vitre avant",
+    "ar": "نافذة أمامية",
+    "size": "glass",
+    "structural": false,
+    "install_cost_dzd": 3000
+  },
+  "back-window": {
+    "en": "rear side window",
+    "fr": "vitre arrière",
+    "ar": "نافذة خلفية",
+    "size": "glass",
+    "structural": false,
+    "install_cost_dzd": 3000
+  },
+  "headlight": {
+    "en": "headlight",
+    "fr": "phare avant optique",
+    "ar": "المصباح الأمامي",
+    "size": "small",
+    "structural": false,
+    "install_cost_dzd": 2000
+  },
+  "tail-light": {
+    "en": "tail light",
+    "fr": "feu arrière optique",
+    "ar": "المصباح الخلفي",
+    "size": "small",
+    "structural": false,
+    "install_cost_dzd": 2000
+  },
+  "mirror": {
+    "en": "side mirror",
+    "fr": "rétroviseur",
+    "ar": "مرآة جانبية",
+    "size": "small",
+    "structural": false,
+    "install_cost_dzd": 2000
+  },
+  "grille": {
+    "en": "front grille",
+    "fr": "calandre masque avant",
+    "ar": "شبك أمامي",
+    "size": "small",
+    "structural": false,
+    "install_cost_dzd": 2000
+  },
+  "license-plate": {
+    "en": "license plate",
+    "fr": "plaque immatriculation",
+    "ar": "لوحة الترقيم",
+    "size": "small",
+    "structural": false,
+    "install_cost_dzd": 1000
+  },
+  "front-wheel": {
+    "en": "front wheel and tire",
+    "fr": "jante avant roue pneu",
+    "ar": "عجلة أمامية",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 3000
+  },
+  "back-wheel": {
+    "en": "rear wheel and tire",
+    "fr": "jante arrière roue pneu",
+    "ar": "عجلة خلفية",
+    "size": "medium",
+    "structural": false,
+    "install_cost_dzd": 3000
+  }
+}

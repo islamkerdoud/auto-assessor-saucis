@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+.env.*
+*.key
+*.pem
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*secret*.json
+gcp-*.json
+vertex*.json
+kaggle.json
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
