@@ -1,0 +1,272 @@
+{
+  "run_name": "yolo26m_seg_phase1_80_10_10_no_overlap",
+  "overlap_mask": false,
+  "epochs_completed": 102,
+  "best_epoch_by_mask_map50_95": 67,
+  "split_counts": {
+    "train": 798,
+    "val": 100,
+    "test": 100
+  },
+  "val_total_instances": 1573,
+  "test_total_instances": 1619,
+  "val_global": {
+    "box_p": 0.879,
+    "box_r": 0.866,
+    "box_map50": 89.08,
+    "box_map50_95": 67.7,
+    "mask_p": 0.891,
+    "mask_r": 0.867,
+    "mask_map50": 88.87,
+    "mask_map50_95": 65.49
+  },
+  "test_global": {
+    "box_p": 0.895,
+    "box_r": 0.848,
+    "box_map50": 88.4,
+    "box_map50_95": 68.23,
+    "mask_p": 0.894,
+    "mask_r": 0.863,
+    "mask_map50": 88.63,
+    "mask_map50_95": 66.41,
+    "speed_ms": {
+      "preprocess": 1.36,
+      "inference": 15.56,
+      "loss": 0.0,
+      "postprocess": 1.2
+    }
+  },
+  "test_per_class": [
+    {
+      "class_id": 0,
+      "class_name": "Quarter-panel",
+      "test_instances": 85,
+      "box_ap50": 87.97,
+      "box_ap50_95": 59.26,
+      "mask_p": 0.923,
+      "mask_r": 0.843,
+      "mask_ap50": 92.0,
+      "mask_ap50_95": 61.26
+    },
+    {
+      "class_id": 1,
+      "class_name": "Front-wheel",
+      "test_instances": 91,
+      "box_ap50": 97.32,
+      "box_ap50_95": 81.32,
+      "mask_p": 0.976,
+      "mask_r": 0.978,
+      "mask_ap50": 97.32,
+      "mask_ap50_95": 83.7
+    },
+    {
+      "class_id": 2,
+      "class_name": "Back-window",
+      "test_instances": 125,
+      "box_ap50": 90.61,
+      "box_ap50_95": 65.29,
+      "mask_p": 0.888,
+      "mask_r": 0.88,
+      "mask_ap50": 91.87,
+      "mask_ap50_95": 63.96
+    },
+    {
+      "class_id": 3,
+      "class_name": "Trunk",
+      "test_instances": 43,
+      "box_ap50": 62.7,
+      "box_ap50_95": 45.46,
+      "mask_p": 0.652,
+      "mask_r": 0.651,
+      "mask_ap50": 58.7,
+      "mask_ap50_95": 42.25
+    },
+    {
+      "class_id": 4,
+      "class_name": "Front-door",
+      "test_instances": 94,
+      "box_ap50": 97.35,
+      "box_ap50_95": 86.75,
+      "mask_p": 0.986,
+      "mask_r": 0.957,
+      "mask_ap50": 96.95,
+      "mask_ap50_95": 85.63
+    },
+    {
+      "class_id": 5,
+      "class_name": "Rocker-panel",
+      "test_instances": 93,
+      "box_ap50": 96.56,
+      "box_ap50_95": 66.8,
+      "mask_p": 0.877,
+      "mask_r": 0.882,
+      "mask_ap50": 93.17,
+      "mask_ap50_95": 48.15
+    },
+    {
+      "class_id": 6,
+      "class_name": "Grille",
+      "test_instances": 58,
+      "box_ap50": 76.14,
+      "box_ap50_95": 54.9,
+      "mask_p": 0.721,
+      "mask_r": 0.81,
+      "mask_ap50": 79.93,
+      "mask_ap50_95": 53.38
+    },
+    {
+      "class_id": 7,
+      "class_name": "Windshield",
+      "test_instances": 65,
+      "box_ap50": 97.99,
+      "box_ap50_95": 89.67,
+      "mask_p": 0.994,
+      "mask_r": 0.969,
+      "mask_ap50": 96.04,
+      "mask_ap50_95": 85.8
+    },
+    {
+      "class_id": 8,
+      "class_name": "Front-window",
+      "test_instances": 105,
+      "box_ap50": 85.85,
+      "box_ap50_95": 56.45,
+      "mask_p": 0.905,
+      "mask_r": 0.838,
+      "mask_ap50": 87.23,
+      "mask_ap50_95": 60.49
+    },
+    {
+      "class_id": 9,
+      "class_name": "Back-door",
+      "test_instances": 75,
+      "box_ap50": 94.8,
+      "box_ap50_95": 85.6,
+      "mask_p": 0.928,
+      "mask_r": 0.92,
+      "mask_ap50": 94.8,
+      "mask_ap50_95": 82.95
+    },
+    {
+      "class_id": 10,
+      "class_name": "Headlight",
+      "test_instances": 98,
+      "box_ap50": 86.64,
+      "box_ap50_95": 68.01,
+      "mask_p": 0.953,
+      "mask_r": 0.819,
+      "mask_ap50": 89.66,
+      "mask_ap50_95": 66.01
+    },
+    {
+      "class_id": 11,
+      "class_name": "Back-wheel",
+      "test_instances": 90,
+      "box_ap50": 96.88,
+      "box_ap50_95": 80.88,
+      "mask_p": 0.94,
+      "mask_r": 0.978,
+      "mask_ap50": 96.88,
+      "mask_ap50_95": 82.67
+    },
+    {
+      "class_id": 12,
+      "class_name": "Back-windshield",
+      "test_instances": 28,
+      "box_ap50": 90.71,
+      "box_ap50_95": 75.12,
+      "mask_p": 0.941,
+      "mask_r": 0.857,
+      "mask_ap50": 92.48,
+      "mask_ap50_95": 74.58
+    },
+    {
+      "class_id": 13,
+      "class_name": "Hood",
+      "test_instances": 76,
+      "box_ap50": 94.02,
+      "box_ap50_95": 83.89,
+      "mask_p": 0.974,
+      "mask_r": 0.921,
+      "mask_ap50": 94.1,
+      "mask_ap50_95": 81.51
+    },
+    {
+      "class_id": 14,
+      "class_name": "Fender",
+      "test_instances": 97,
+      "box_ap50": 92.35,
+      "box_ap50_95": 76.05,
+      "mask_p": 0.96,
+      "mask_r": 0.907,
+      "mask_ap50": 92.12,
+      "mask_ap50_95": 74.2
+    },
+    {
+      "class_id": 15,
+      "class_name": "Tail-light",
+      "test_instances": 63,
+      "box_ap50": 73.91,
+      "box_ap50_95": 52.16,
+      "mask_p": 0.82,
+      "mask_r": 0.762,
+      "mask_ap50": 75.24,
+      "mask_ap50_95": 51.85
+    },
+    {
+      "class_id": 16,
+      "class_name": "License-plate",
+      "test_instances": 36,
+      "box_ap50": 70.98,
+      "box_ap50_95": 56.0,
+      "mask_p": 0.669,
+      "mask_r": 0.722,
+      "mask_ap50": 69.51,
+      "mask_ap50_95": 48.4
+    },
+    {
+      "class_id": 17,
+      "class_name": "Front-bumper",
+      "test_instances": 73,
+      "box_ap50": 96.02,
+      "box_ap50_95": 80.82,
+      "mask_p": 0.951,
+      "mask_r": 0.932,
+      "mask_ap50": 94.52,
+      "mask_ap50_95": 76.47
+    },
+    {
+      "class_id": 18,
+      "class_name": "Back-bumper",
+      "test_instances": 45,
+      "box_ap50": 89.04,
+      "box_ap50_95": 69.66,
+      "mask_p": 0.924,
+      "mask_r": 0.756,
+      "mask_ap50": 87.01,
+      "mask_ap50_95": 70.07
+    },
+    {
+      "class_id": 19,
+      "class_name": "Mirror",
+      "test_instances": 96,
+      "box_ap50": 90.44,
+      "box_ap50_95": 48.83,
+      "mask_p": 0.908,
+      "mask_r": 0.923,
+      "mask_ap50": 92.33,
+      "mask_ap50_95": 53.3
+    },
+    {
+      "class_id": 20,
+      "class_name": "Roof",
+      "test_instances": 83,
+      "box_ap50": 88.12,
+      "box_ap50_95": 49.92,
+      "mask_p": 0.898,
+      "mask_r": 0.819,
+      "mask_ap50": 89.32,
+      "mask_ap50_95": 47.97
+    }
+  ]
+}
